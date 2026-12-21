@@ -243,5 +243,9 @@
 	{
 		"classname": "trigger_once"
 		"hammerid": "13438"
-	}
+	},
+	"dr_bunnyland_b2":
+	{
+		"targetname": "Respawner"
+		"classname": "trigger_once"
 }
