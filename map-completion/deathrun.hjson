@@ -248,5 +248,5 @@
 	{
 		"targetname": "Respawner"
 		"classname": "trigger_once"
-	}
+	},
 }
