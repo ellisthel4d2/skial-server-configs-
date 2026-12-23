@@ -249,4 +249,9 @@
 		"targetname": "Respawner"
 		"classname": "trigger_once"
 	},
+	"dr_birmingham_b7b":
+	{
+		"targetname": "EndingTrigger"
+		"classname": "trigger_once"
+	},
 }
