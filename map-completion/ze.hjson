@@ -9,699 +9,807 @@
   //   rounds: 3
   // }
 
-ze_castle_escape_b2: {
-	rounds: 1
-}
-	
-ze_bridge_y_z: {
-	rounds: 1
-}
-	
-ze_jambled_v1c: {
-	rounds: 1
-}
-	
-ze_mariah_carey_christmas_massacre_v1c: {
-	rounds: 1
-}
-	
-ze_backrooms_deathbed_sk5: {
-	rounds: 1
-}
-	
-ze_ratescape_sk5: {
-	rounds: 3
-}
-	
-ze_8bit_sk5: {
-	rounds: 6
-}
-	
-ze_garten_of_banbantaylorythmics_bald67selene_update_v3b: {
-	rounds: 2
-}
-	
-ze_rooftop_runaway1_skial_2: {
-	rounds: 1
-}
-	
-ze_rooftop_rogue_skial_2: {
-	rounds: 4
-}
-	
-ze_potc_skial_1: {
-	rounds: 1
-}
-	
-ze_silent_hill_2_illusion_skial_1: {
-	rounds: 3
-}
-	
-ze_elevator_escape_skial_2: {
-	rounds: 1
-}
-	
-ze_starwars_skial_3: {
-	rounds: 6
-}
-	
-ze_biohazard2_sewer_skial_1: {
-	rounds: 1
-}
-	
-ze_venice_escape_skial_2: {
-	rounds: 1
-}
-	
-ze_inboxed_skial_1: {
-	rounds: 4
-}
-	
-ze_industrial_dejavu_skial_2: {
-	rounds: 4
-}
-	
-ze_raccoon_facility_skial_1: {
-	rounds: 1
-}
-	
-ze_dangerous_waters_skial_2: {
-	rounds: 1
-}
-	
-ze_licciana_escape_skial_1: {
-	rounds: 1
-}
-	
-ze_arctic_escape_skial_3: {
-	rounds: 1
-}
-	
-ze_alien_shooter_skial_2: {
-	rounds: 1
-}
-	
-ze_biohazard2_rpd_skial_4: {
-	rounds: 1
-}
-	
-ze_scp_skial_4: {
-	rounds: 1
-}
-	
-ze_raiin_v2e: {
-	rounds: 1
-}
-	
-ze_minecraft_universe_skial_2: {
-	rounds: 1
-}
-	
-ze_laserhell_v1_1_1_1: {
-	rounds: 2
-}
-	
-ze_krusty_krab_skial_4: {
-	rounds: 3
-}
-	
-ze_freezy_v1f: {
-	rounds: 1
-}
-	
-ze_best_korea_skial_4: {
-	rounds: 3
-}
-	
-ze_atix_panic_b3t_skial_1: {
-	rounds: 1
-}
-	
-ze_death_star_escape_skial_2: {
-	rounds: 1
-}
-	
-ze_jurassicpark_skial_1: {
-	rounds: 1
-}
-	
-ze_lila_panic_escape_skial_2: {
-	rounds: 9
-}
-	
-ze_trainescape_skial_4: {
-	rounds: 1
-}
-	
-ze_rocket_escape_skial_2: {
-	rounds: 1
-}
-	
-ze_saw_final_skial_9: {
-	rounds: 1
-}
-	
-ze_atix_apocalypse_skial_13: {
-	rounds: 1
-}
-	
-ze_nostromo_redux_s3: {
-	rounds: 1
-}
-	
-ze_italy_town_s3: {
-	rounds: 4
-}
-	
-ze_blackmesa_escape_final_s2: {
-	rounds: 1
-}
-	
-ze_echo_boatescape_extended_s1: {
-	rounds: 1
-}
-	
-ze_kitchen_skial_10: {
-	rounds: 3
-}
-	
-ze_random_skial_8: {
-	rounds: 1
-}
-	
-ze_surf_vortex_skial_6: {
-	rounds: 1
-}
-	
-ze_surf_froyo_b3: {
-	rounds: 7
-}
-	
-ze_breezy_v5e: {
-	rounds: 3
-}
-	
-ze_among_us_green_screen_car_crash_af727: {
-	rounds: 1
-}
-	
-ze_DOOM_skial_3: {
-	rounds: 3
-}
-	
-ze_star_wars_prequel_skial_11: {
-	rounds: 3
-}
+  ze_castle_escape_b2: {
+    rounds: 1
+  }
 
-# reportedly firing more than it should	
-ze_surf_facility_b2: { rounds: 1 }
-	
-ze_persona_v3_fix: {
-	rounds: 3
-}
-	
-ze_icecap_escape_skial_o2: {
-	rounds: 1
-}
-	
-ze_pirates_port_royal_skial_12: {
-	rounds: 5
-}
-	
-ze_santassination_s4: {
-	rounds: 4
-}
-	
-ze_uchiha_legacy_skial_8: {
-	rounds: 4
-}
-	
-ze_fapescape_skial_4: {
-	rounds: 6
-}
-	
-ze_portal_story_skial_6: {
-	rounds: 3
-}
-	
-ze_pokemon_adventure_skial_11: {
-	rounds: 3
-}
-	
-ze_lotr_mines_of_moria_skial_4: {
-	rounds: 1
-}
-	
-ze_lotr_helms_deep_skial_9: {
-	rounds: 1
-}
-	
-ze_bowser_in_the_fire_sea_skial_6: {
-	rounds: 6
-}
-	
-ze_space_station_skial_2: {
-	rounds: 1
-}
-	
-ze_squid_game_skial_6: {
-	rounds: 1
-}
-	
-ze_atix_panic2_skial_5: {
-	rounds: 1
-}
-	
-ze_defense3002_skial_3: {
-	rounds: 1
-}
-	
-ze_666_crazy_escape_v2: {
-	rounds: 2
-}
-	
-ze_ascension_v6b: {
-	rounds: 2
-}
-	
-ze_realm_h2: {
-	rounds: 1
-}
-	
-ze_super_mario_64_skial_4: {
-	rounds: 4
-}
-	
-ze_sunlight_skial_1: {
-	rounds: 4
-}
-	
-ze_onahole_skial_4: {
-	rounds: 6
-}
-	
-ze_voodoo_islands_skial_5: {
-	rounds: 1
-}
-	
-ze_shroomforest3_skial_1: {
-	rounds: 7
-}
-	
-ze_shroomforest2_skial_1: {
-	rounds: 7
-}
-	
-ze_swamp_facility_b2d: {
-	rounds: 2
-}
-	
-ze_shroomforest_skial_10: {
-	rounds: 7
-}
-	
-ze_otakuroom_skial_4: {
-	rounds: 3
-}
-	
-ze_minecraft_adventure_skial_6: {
-	rounds: 4
-}
-	
-ze_subway_escape_skial_9: {
-	rounds: 1
-}
-	
-ze_jurassic_park_story_skial_5: {
-	rounds: 1
-}
-	
-ze_icecap_escape_v5_skial33: {
-	rounds: 1
-}
-	
-ze_bathroom_skial_8: {
-	rounds: 2
-}
-	
-ze_sorrento_escape_skial_2: {
-	rounds: 4
-}
-	
-ze_timesplitters_skial_2: {
-	rounds: 1
-}
-	
-ze_3valley_skial_8: {
-	rounds: 1
-}
-	
-ze_titanic_skial_13: {
-	rounds: 1
-}
-	
-ze_challenger_skial4: {
-	rounds: 1
-}
-	
-ze_fall_guys_skial_2: {
-	rounds: 1
-}
-	
-ze_ffxii_ridorana_cataract_t2: {
-	rounds: 4
-}
-	
-ze_luciddreams_v3_6_f2: {
-	rounds: 1
-}
-	
-ze_dreamin_skial_8: {
-	rounds: 4
-}
-	
-ze_quicksand_v1e: {
-	rounds: 4
-}
-	
-ze_djinn_b1: {
-	rounds: 1
-}
-	
-ze_crazy_escape_skial_3: {
-	rounds: 3
-}
-	
-ze_dark_souls_skial_3: {
-	rounds: 1
-}
-	
-ze_diddle_skial_12: {
-	rounds: 6
-}
-	
-ze_frostdrake_tower_skial_3: {
-	rounds: 1
-}
-	
-ze_frozentemple_b1: {
-	rounds: 1
-}
-	
-ze_frozen_abyss_skial_1: {
-	rounds: 2
-}
-	
-ze_garten_of_banban_laserdance_awesomeworld_taylors_version_v2: {
-	rounds: 1
-}
-	
-ze_johnny_nukem_skial_6: {
-	rounds: 3
-}
-	
-ze_luciddreams_b1: {
-	rounds: 1
-}
-	
-ze_meatropolis_skial_2: {
-	rounds: 3
-}
-	
-ze_mist_skial_3: {
-	rounds: 1
-}
-	
-ze_rush_b_skial_7: {
-	rounds: 1
-}
-	
-ze_visualizer_skial_4: {
-	rounds: 6
-}
-	
-ze_obj_npst_tf2_f4: {
-	rounds: 1
-}
-	
-ze_stalker_ultimate_s4fix: {
-	rounds: 5
-}
-	
-ze_neochrome_b1: {
-	rounds: 1
-}
-	
-ze_obj_rampage_skial_6: {
-	rounds: 1
-}
-	
-ze_obj_filth_skial_4: {
-	rounds: 1
-}
-	
-ze_A_E_S_T_H_E_T_I_C_p3: {
-	rounds: 1
-}
-	
-ze_hydroponic_garden_s_2: {
-	rounds: 4
-}
-	
-ze_nomada_h5: {
-	rounds: 3
-}
-	
-ze_grau_fyb: {
-	rounds: 3
-}
-	
-ze_ffxiv_wanderers_palace_skial_4: {
-	rounds: 4
-}
-	
-ze_aooka_skial_2: {
-	rounds: 4
-}
-	
-ze_randomizer_skial_4: {
-	rounds: 1
-}
-	
-ze_eerie_escape_redux_s4fix: {
-	rounds: 7
-}
-	
-ze_offliner_skial_1: {
-	rounds: 1
-}
-	
-ze_ffxii_mt_bur_omisace_b1: {
-	rounds: 4
-}
-	
-ze_ffvii_malgo_reactor_s5: {
-	rounds: 6
-}
-	
-ze_ffxii_westersand_skial_5: {
-	rounds: 5
-}
-	
-ze_serpentis_temple_skial_6: {
-	rounds: 5
-}
-	
-ze_warlab_v5: {
-	rounds: 1
-}
-	
-ze_bioluminescent_v2: {
-	rounds: 3
-}
-	
-ze_ryujin_v3: {
-	rounds: 3
-}
-	
-ze_deadcore_skial_5: {
-	rounds: 4
-}
-	
-ze_sandstone_v2d: {
-	rounds: 4
-}
-	
-ze_night_cinema_s3fix: {
-	rounds: 6
-}
-	
-ze_parkour_paradise_v3d: {
-	rounds: 4
-}
-	
-ze_pkmn_adventure_s4fix: {
-	rounds: 5
-}
-	
-ze_2049_tf2_f3: {
-	rounds: 2
-}
-	
-ze_street_fight_with_autism_v5_s1: {
-	rounds: 3
-}
-	
-ze_chroma_k1: {
-	rounds: 1
-}
-	
-ze_sonic3_skial_3: {
-	rounds: 2
-}
-	
-ze_laserheaven_v2a: {
-	rounds: 3
-}
-	
-ze_minimal_skial_2: {
-	rounds: 4
-}
-	
-ze_S_A_M_skial_9: {
-	rounds: 5
-}
-	
-ze_m0w0m_b4_f2: {
-	rounds: 6
-}
-	
-ze_l0v0l_v1: {
-	rounds: 4
-}
-	
-ze_outlast_skial_6: {
-	rounds: 2
-}
-	
-ze_evernight_skial_1: {
-	rounds: 3
-}
-	
-ze_ffvii_cosmo_canyon_skial_9: {
-	rounds: 4
-}
-	
-ze_oot_shadowtemple_skial_2: {
-	rounds: 1
-}
-	
-ze_fapescape_rote_skial_9: {
-	rounds: 6
-}
-	
-ze_ffvii_mako_reactor_skial_13: {
-	rounds: 4
-}
-	
-ze_ffvii_mako_reactor_v6_b6: {
-	rounds: 5
-}
-	
-ze_gris_skial_5: {
-	rounds: 4
-}
-	
-ze_last_man_standing_b1: {
-	rounds: 10
-}
-	
-ze_lotr_minas_tirith_skial_14: {
-	rounds: 8
-}
-	
-ze_palace_of_minolila_skial_8: {
-	rounds: 5
-}
-	
-ze_predator_ultimate_skial_3: {
-	rounds: 4
-}
-	
-ze_rizomata_skial_8: {
-	rounds: 5
-}
-	
-ze_tyranny2_skial_6: {
-	rounds: 5
-}
-	
-ze_v0u0v_b2: {
-	rounds: 6
-}
-	
-ze_cartender_b4: {
-	rounds: 1
-}
-	
-ze_roof_adventure_skial_2: {
-	rounds: 7
-}
-	
-ze_simpsons_escape_extreme_a3_5: {
-	rounds: 4
-}
-	
-ze_aot_trost_skial_2: {
-	rounds: 4
-}
-	
-ze_obj_void_sk7: {
-	rounds: 1
-}
-	
-ze_boatescape888_v1_8f: {
-	rounds: 3
-}
-	
-ze_ffxii_mt_bur_snow_s2: {
-	rounds: 4
-}
-	
-ze_obj_rescape_sk3: {
-	rounds: 1
-}
-	
-ze_orangetopia_v1_3: {
-	rounds: 1
-}
-	
-ze_backrooms_sk1: {
-	rounds: 7
-}
-	
-ze_xenovation_v3_5b: {
-	rounds: 1
-}
-	
-ze_ffvii_snow_cosmo_v5_5b: {
-	rounds: 5
-}
-	
-ze_metro_world_skial_4: {
-	rounds: 1
-}
-	
-ze_obj_insane_v9_2: {
-	rounds: 1
-}
-	
-ze_lego_sk1: {
-	rounds: 1
-}
-	
-ze_arcana_heart_sk3fix: {
-	rounds: 5
-}
+  ze_bridge_y_z: {
+    rounds: 1
+  }
+
+  ze_jambled_v1c: {
+    rounds: 1
+  }
+
+  ze_mariah_carey_christmas_massacre_v1c: {
+    rounds: 1
+  }
+
+  ze_backrooms_deathbed_sk5: {
+    rounds: 1
+  }
+
+  ze_ratescape_sk5: {
+    rounds: 3
+  }
+
+  ze_8bit_sk5: {
+    rounds: 6
+  }
+
+  ze_garten_of_banbantaylorythmics_bald67selene_update_v3b: {
+    rounds: 2
+  }
+
+  ze_rooftop_runaway1_skial_2: {
+    rounds: 1
+  }
+
+  ze_rooftop_rogue_skial_2: {
+    rounds: 4
+  }
+
+  ze_potc_skial_1: {
+    rounds: 1
+  }
+
+  ze_silent_hill_2_illusion_skial_1: {
+    rounds: 3
+  }
+
+  ze_elevator_escape_skial_2: {
+    rounds: 1
+  }
+
+  ze_starwars_skial_3: {
+    rounds: 6
+  }
+
+  ze_biohazard2_sewer_skial_1: {
+    rounds: 1
+  }
+
+  ze_venice_escape_skial_2: {
+    rounds: 1
+  }
+
+  ze_inboxed_skial_1: {
+    rounds: 4
+  }
+
+  ze_industrial_dejavu_skial_2: {
+    rounds: 4
+  }
+
+  ze_raccoon_facility_skial_1: {
+    rounds: 1
+  }
+
+  ze_dangerous_waters_skial_2: {
+    rounds: 1
+  }
+
+  ze_licciana_escape_skial_1: {
+    rounds: 1
+  }
+
+  ze_arctic_escape_skial_3: {
+    rounds: 1
+  }
+
+  ze_alien_shooter_skial_2: {
+    rounds: 1
+  }
+
+  ze_biohazard2_rpd_skial_4: {
+    rounds: 1
+  }
+
+  ze_scp_skial_4: {
+    rounds: 1
+  }
+
+  ze_raiin_v2e: {
+    rounds: 1
+  }
+
+  ze_minecraft_universe_skial_2: {
+    rounds: 1
+  }
+
+  ze_laserhell_v1_1_1_1: {
+    rounds: 2
+  }
+
+  ze_krusty_krab_skial_4: {
+    rounds: 3
+  }
+
+  ze_freezy_v1f: {
+    rounds: 1
+  }
+
+  ze_best_korea_skial_4: {
+    rounds: 3
+  }
+
+  ze_atix_panic_b3t_skial_1: {
+    rounds: 1
+  }
+
+  ze_death_star_escape_skial_2: {
+    rounds: 1
+  }
+
+  ze_jurassicpark_skial_1: {
+    rounds: 1
+  }
+
+  ze_lila_panic_escape_skial_2: {
+    rounds: 9
+  }
+
+  ze_trainescape_skial_4: {
+    rounds: 1
+  }
+
+  ze_rocket_escape_skial_2: {
+    rounds: 1
+  }
+
+  ze_saw_final_skial_9: {
+    rounds: 1
+  }
+
+  ze_atix_apocalypse_skial_13: {
+    rounds: 1
+  }
+
+  ze_nostromo_redux_s3: {
+    rounds: 1
+  }
+
+  ze_italy_town_s3: {
+    rounds: 4
+  }
+
+  ze_blackmesa_escape_final_s2: {
+    rounds: 1
+  }
+
+  ze_echo_boatescape_extended_s1: {
+    rounds: 1
+  }
+
+  ze_kitchen_skial_10: {
+    rounds: 3
+  }
+
+  ze_random_skial_8: {
+    rounds: 1
+  }
+
+  ze_surf_vortex_skial_6: {
+    rounds: 1
+  }
+
+  ze_surf_froyo_b3: {
+    rounds: 7
+  }
+
+  ze_breezy_v5e: {
+    rounds: 3
+  }
+
+  ze_among_us_green_screen_car_crash_af727: {
+    rounds: 1
+  }
+
+  ze_DOOM_skial_3: {
+    rounds: 3
+  }
+
+  ze_star_wars_prequel_skial_11: {
+    rounds: 3
+  }
+
+  # reportedly firing more than it should
+  ze_surf_facility_b2: { rounds: 1 }
+
+  ze_persona_v3_fix: {
+    rounds: 3
+  }
+
+  ze_icecap_escape_skial_o2: {
+    rounds: 1
+  }
+
+  ze_pirates_port_royal_skial_12: {
+    rounds: 5
+  }
+
+  ze_santassination_s4: {
+    rounds: 4
+  }
+
+  ze_uchiha_legacy_skial_8: {
+    rounds: 4
+  }
+
+  ze_fapescape_skial_4: {
+    rounds: 6
+  }
+
+  ze_portal_story_skial_6: {
+    rounds: 3
+  }
+
+  ze_pokemon_adventure_skial_11: {
+    rounds: 3
+  }
+
+  ze_lotr_mines_of_moria_skial_4: {
+    rounds: 1
+  }
+
+  ze_lotr_helms_deep_skial_9: {
+    rounds: 1
+  }
+
+  ze_bowser_in_the_fire_sea_skial_6: {
+    rounds: 6
+  }
+
+  ze_space_station_skial_2: {
+    rounds: 1
+  }
+
+  ze_squid_game_skial_6: {
+    rounds: 1
+  }
+
+  ze_atix_panic2_skial_5: {
+    rounds: 1
+  }
+
+  ze_defense3002_skial_3: {
+    rounds: 1
+  }
+
+  ze_666_crazy_escape_v2: {
+    rounds: 2
+  }
+
+  ze_ascension_v6b: {
+    rounds: 2
+  }
+
+  ze_realm_h2: {
+    rounds: 1
+  }
+
+  ze_super_mario_64_skial_4: {
+    rounds: 4
+  }
+
+  ze_sunlight_skial_1: {
+    rounds: 4
+  }
+
+  ze_onahole_skial_4: {
+    rounds: 6
+  }
+
+  ze_voodoo_islands_skial_5: {
+    rounds: 1
+  }
+
+  ze_shroomforest3_skial_1: {
+    rounds: 7
+  }
+
+  ze_shroomforest2_skial_1: {
+    rounds: 7
+  }
+
+  ze_swamp_facility_b2d: {
+    rounds: 2
+  }
+
+  ze_shroomforest_skial_10: {
+    rounds: 7
+  }
+
+  ze_otakuroom_skial_4: {
+    rounds: 3
+  }
+
+  ze_minecraft_adventure_skial_6: {
+    rounds: 4
+  }
+
+  ze_subway_escape_skial_9: {
+    rounds: 1
+  }
+
+  ze_jurassic_park_story_skial_5: {
+    rounds: 1
+  }
+
+  ze_icecap_escape_v5_skial33: {
+    rounds: 1
+  }
+
+  ze_bathroom_skial_8: {
+    rounds: 2
+  }
+
+  ze_sorrento_escape_skial_2: {
+    rounds: 4
+  }
+
+  ze_timesplitters_skial_2: {
+    rounds: 1
+  }
+
+  ze_3valley_skial_8: {
+    rounds: 1
+  }
+
+  ze_titanic_skial_13: {
+    rounds: 1
+  }
+
+  ze_challenger_skial4: {
+    rounds: 1
+  }
+
+  ze_fall_guys_skial_2: {
+    rounds: 1
+  }
+
+  ze_ffxii_ridorana_cataract_t2: {
+    rounds: 4
+  }
+
+  ze_luciddreams_v3_6_f2: {
+    rounds: 1
+  }
+
+  ze_dreamin_skial_8: {
+    rounds: 4
+  }
+
+  ze_quicksand_v1e: {
+    rounds: 4
+  }
+
+  ze_djinn_b1: {
+    rounds: 1
+  }
+
+  ze_crazy_escape_skial_3: {
+    rounds: 3
+  }
+
+  ze_dark_souls_skial_3: {
+    rounds: 1
+  }
+
+  ze_diddle_skial_12: {
+    rounds: 6
+  }
+
+  ze_frostdrake_tower_skial_3: {
+    rounds: 1
+  }
+
+  ze_frozentemple_b1: {
+    rounds: 1
+  }
+
+  ze_frozen_abyss_skial_1: {
+    rounds: 2
+  }
+
+  ze_garten_of_banban_laserdance_awesomeworld_taylors_version_v2: {
+    rounds: 1
+  }
+
+  ze_johnny_nukem_skial_6: {
+    rounds: 3
+  }
+
+  ze_luciddreams_b1: {
+    rounds: 1
+  }
+
+  ze_meatropolis_skial_2: {
+    rounds: 3
+  }
+
+  ze_mist_skial_3: {
+    rounds: 1
+  }
+
+  ze_rush_b_skial_7: {
+    rounds: 1
+  }
+
+  ze_visualizer_skial_4: {
+    rounds: 6
+  }
+
+  ze_obj_npst_tf2_f4: {
+    rounds: 1
+  }
+
+  ze_stalker_ultimate_s4fix: {
+    rounds: 5
+  }
+
+  ze_neochrome_b1: {
+    rounds: 1
+  }
+
+  ze_obj_rampage_skial_6: {
+    rounds: 1
+  }
+
+  ze_obj_filth_skial_4: {
+    rounds: 1
+  }
+
+  ze_A_E_S_T_H_E_T_I_C_p3: {
+    rounds: 1
+  }
+
+  ze_hydroponic_garden_s_2: {
+    rounds: 4
+  }
+
+  ze_nomada_h5: {
+    rounds: 3
+  }
+
+  ze_grau_fyb: {
+    rounds: 3
+  }
+
+  ze_ffxiv_wanderers_palace_skial_4: {
+    rounds: 4
+  }
+
+  ze_aooka_skial_2: {
+    rounds: 4
+  }
+
+  ze_randomizer_skial_4: {
+    rounds: 1
+  }
+
+  ze_eerie_escape_redux_s4fix: {
+    rounds: 7
+  }
+
+  ze_offliner_skial_1: {
+    rounds: 1
+  }
+
+  ze_ffxii_mt_bur_omisace_b1: {
+    rounds: 4
+  }
+
+  ze_ffvii_malgo_reactor_s5: {
+    rounds: 6
+  }
+
+  ze_ffxii_westersand_skial_5: {
+    rounds: 5
+  }
+
+  ze_serpentis_temple_skial_6: {
+    rounds: 5
+  }
+
+  ze_warlab_v5: {
+    rounds: 1
+  }
+
+  ze_bioluminescent_v2: {
+    rounds: 3
+  }
+
+  ze_ryujin_v3: {
+    rounds: 3
+  }
+
+  ze_deadcore_skial_5: {
+    rounds: 4
+  }
+
+  ze_sandstone_v2d: {
+    rounds: 4
+  }
+
+  ze_night_cinema_s3fix: {
+    rounds: 6
+  }
+
+  ze_parkour_paradise_v3d: {
+    rounds: 4
+  }
+
+  ze_pkmn_adventure_s4fix: {
+    rounds: 5
+  }
+
+  ze_2049_tf2_f3: {
+    rounds: 2
+  }
+
+  ze_street_fight_with_autism_v5_s1: {
+    rounds: 3
+  }
+
+  ze_chroma_k1: {
+    rounds: 1
+  }
+
+  ze_sonic3_skial_3: {
+    rounds: 2
+  }
+
+  ze_laserheaven_v2a: {
+    rounds: 3
+  }
+
+  ze_minimal_skial_2: {
+    rounds: 4
+  }
+
+  ze_S_A_M_skial_9: {
+    rounds: 5
+  }
+
+  ze_m0w0m_b4_f2: {
+    rounds: 6
+  }
+
+  ze_l0v0l_v1: {
+    rounds: 4
+  }
+
+  ze_outlast_skial_6: {
+    rounds: 2
+  }
+
+  ze_evernight_skial_1: {
+    rounds: 3
+  }
+
+  ze_ffvii_cosmo_canyon_skial_9: {
+    rounds: 4
+  }
+
+  ze_oot_shadowtemple_skial_2: {
+    rounds: 1
+  }
+
+  ze_fapescape_rote_skial_9: {
+    rounds: 6
+  }
+
+  ze_ffvii_mako_reactor_skial_13: {
+    rounds: 4
+  }
+
+  ze_ffvii_mako_reactor_v6_b6: {
+    rounds: 5
+  }
+
+  ze_gris_skial_5: {
+    rounds: 4
+  }
+
+  ze_last_man_standing_b1: {
+    rounds: 10
+  }
+
+  ze_lotr_minas_tirith_skial_14: {
+    rounds: 8
+  }
+
+  ze_palace_of_minolila_skial_8: {
+    rounds: 5
+  }
+
+  ze_predator_ultimate_skial_3: {
+    rounds: 4
+  }
+
+  ze_rizomata_skial_8: {
+    rounds: 5
+  }
+
+  ze_tyranny2_skial_6: {
+    rounds: 5
+  }
+
+  ze_v0u0v_b2: {
+    rounds: 6
+  }
+
+  ze_cartender_b4: {
+    rounds: 1
+  }
+
+  ze_roof_adventure_skial_2: {
+    rounds: 7
+  }
+
+  ze_simpsons_escape_extreme_a3_5: {
+    rounds: 4
+  }
+
+  ze_aot_trost_skial_2: {
+    rounds: 4
+  }
+
+  ze_obj_void_sk7: {
+    rounds: 1
+  }
+
+  ze_boatescape888_v1_8f: {
+    rounds: 3
+  }
+
+  ze_ffxii_mt_bur_snow_s2: {
+    rounds: 4
+  }
+
+  ze_obj_rescape_sk3: {
+    rounds: 1
+  }
+
+  ze_orangetopia_v1_3: {
+    rounds: 1
+  }
+
+  ze_backrooms_sk1: {
+    rounds: 7
+  }
+
+  ze_xenovation_v3_5b: {
+    rounds: 1
+  }
+
+  ze_ffvii_snow_cosmo_v5_5b: {
+    rounds: 5
+  }
+
+  ze_metro_world_skial_4: {
+    rounds: 1
+  }
+
+  ze_obj_insane_v9_2: {
+    rounds: 1
+  }
+
+  ze_lego_sk1: {
+    rounds: 1
+  }
+
+  ze_arcana_heart_sk3fix: {
+    rounds: 5
+  }
+
+  ze_arcana_heart_final: {
+    rounds: 5
+  }
+
+  ze_unpainted_world_cc1_v2a3: {
+    rounds: 3
+  }
+
+  ze_tf_industries_final1: {
+    rounds: 1
+  }
+
+  ze_subliminal_v2_final5: {
+    rounds: 3
+  }
+
+  ze_shaurma_tf2: {
+    rounds: 3
+  }
+
+  ze_ffxii_mt_bur_omisace_v6_f1: {
+    rounds: 4
+  }
+
+  ze_neon_a1_a: {
+    rounds: 1
+  }
+
+  ze_lifeforms_tf2_f1: {
+    rounds: 4
+  }
+
+  ze_exit_this_earths_atomosphere_2: {
+    rounds: 1
+  }
+
+  ze_overkill_tf2_f4: {
+    rounds: 1
+  }
+
+  ze_journey_tf2: {
+    rounds: 1
+  }
+
+  ze_chosen_ones_tf2_f2: {
+    rounds: 3
+  }
+
+  ze_white_space_b2: {
+    rounds: 1
+  }
+
+  ze_ffxii_feywood_tf2: {
+    rounds: 5
+  }
+
+  ze_dystopia_tf2: {
+    rounds: 1
+  }
+
+  ze_castle_bridge_tf2_f1: {
+    rounds: 1
+  }
+
+  ze_flower_a: {
+    rounds: 1
+  }
+
+  ze_arctic_escape_remake_v1: {
+    rounds: 1
+  }
+
+  ze_ancient_wrath: {
+    rounds: 8
+  }
+
+  ze_ffxii_salikawood_tf2: {
+    rounds: 4
+  }
+
+  ze_ffxii_westersand_v8_z6: {
+    rounds: 4
+  }
+
+  ze_argon_a2z1: {
+    rounds: 1
+  }
+
+  ze_ffxii_mt_bur_snow_f1: {
+    rounds: 4
+  }
+
+  ze_super_mario_64_skial_6: {
+    rounds: 4
+  }
+
+  ze_potc_v4s_tf2: {
+    rounds: 3
+  }
+
+  ze_obj_rescape_sk4: {
+    rounds: 1
+  }
+
+  ze_helium_a1_a: {
+    rounds: 1
+  }
 
 }

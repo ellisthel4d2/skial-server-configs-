@@ -101,3 +101,51 @@ jobs:
           else
             gh api "repos/$GITHUB_REPOSITORY/issues/$N/comments" -f body="$body" >/dev/null
           fi
+  format:
+    # After each push to main: format the config files (tools/fmt.py: whitespace only, and only
+    # when the servers' parsers read a file the same after) and commit that if anything changed.
+    # A push with this workflow's token starts no workflow, so this does not run on its own commit.
+    needs: check
+    if: always() && github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: format-main
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: async2's commit
+        id: a2
+        run: echo "sha=$(git ls-remote https://github.com/skial-com/async2 HEAD | cut -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v6
+        id: cache
+        with:
+          path: hjson2json
+          key: hjson2json-${{ steps.a2.outputs.sha }}-${{ hashFiles('tools/hjson2json.cpp') }}
+      - name: build the servers' hjson parser (async2)
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          A2="$RUNNER_TEMP/a2"
+          git clone -q --depth 1 https://github.com/skial-com/async2 "$A2"
+          git -C "$A2" submodule update -q --init --depth 1 third_party/xxhash third_party/robin-map third_party/simdjson
+          g++ -O1 -std=c++20 -I$A2/src/hjson -I$A2/src/data -I$A2/third_party/xxhash \
+            -I$A2/third_party/robin-map/include -I$A2/third_party/simdjson/singleheader \
+            -o hjson2json tools/hjson2json.cpp $A2/src/hjson/hjson_parse.cpp \
+            $A2/src/data/data_node.cpp $A2/third_party/simdjson/singleheader/simdjson.cpp
+      - name: build SourceMod's KeyValues (SMC) parser
+        run: g++ -O1 -std=c++17 -o smccheck tools/smc/smccheck.cpp
+      - name: format and commit
+        run: |
+          files=$(python3 tools/fmt.py ./hjson2json ./smccheck)
+          [ -n "$files" ] || { echo "already formatted"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$(echo "$files" | wc -l)" -le 3 ]; then
+            msg="format: $(echo "$files" | tr '\n' ' ' | sed 's/ $//')"
+          else
+            msg="format: $(echo "$files" | wc -l) files"
+          fi
+          git commit -qam "$msg" -m "tools/fmt.py: whitespace only, the files read the same." -m "$files"
+          for i in 1 2 3; do git push -q origin HEAD:main && exit 0; git pull -q --rebase origin main; done
+          exit 1

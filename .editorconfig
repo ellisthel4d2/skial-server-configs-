@@ -1,0 +1,18 @@
+# The format tools/fmt.py keeps (it runs after each push to main). GitHub's web
+# editor follows this file too.
+root = true
+
+[*]
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+charset = utf-8
+
+[*.cfg]
+indent_style = tab
+indent_size = 4
+tab_width = 4
+
+[*.hjson]
+indent_style = space
+indent_size = 2

@@ -111,14 +111,7 @@ plugin sees the map as stripper has changed it.
 
 `entwatch/<map>.hjson` lists a zombie escape map's items for the `ze_entwatch` plugin
 (ze_public): every player sees who holds each item and its cooldown or uses left (`!entwatch` hides it).
-The name is the `.bsp` name, case sensitive. A map with no file has no entwatch (with the
-plugin's `ze_entwatch_auto 1` it would show every `zepickup_cs` prop, named after its
-targetname, without cooldowns).
-
-The files were first made by `ze_private/tools/entwatch/gen.py` from the CS entwatch configs
-(NiDE-gg/ZE-Configs, gflze/CSGO-ZE-Configs) and the maps' entity lumps; they are edited by hand
-now. To add a map, run the generator for it (it never writes over an existing file) or write the
-file by hand.
+The name is the `.bsp` name, case sensitive. A map with no file has no entwatch.
 
 ```hjson
 {
@@ -148,10 +141,8 @@ renumbered in the port and found again by name or position.
 
 # Freak Fortress 2
 
-`freak_fortress_2/` is the FF2 server's `configs/freak_fortress_2`: one file per boss, plus
-`characters.cfg` (the boss list), `modifiers.cfg` and the `weapons_rewrite.cfg` loadout. Our FF2
-build reads those three from this folder (upstream reads them from `data/freak_fortress_2/`).
-`loadout.cfg` and `maps.cfg` stay in the server's `data/freak_fortress_2/`.
+`freak_fortress_2/` has one file per boss, plus `characters.cfg` (the boss list),
+`modifiers.cfg` and `weapons_rewrite.cfg` (the weapon loadout).
 
 # Checks
 
@@ -159,21 +150,30 @@ To check an HJSON file's syntax before committing, paste it into Hjson's own pag
 https://hjson.github.io/try.html (it uses Hjson's JavaScript parser, which agrees with the
 servers' on ordinary mistakes).
 
-Every pull request and push that touches an `.hjson` file, `freak_fortress_2/` or `stripper/` is checked by
-GitHub Actions (`.github/workflows/check-hjson.yml`), with the servers' own parsers:
+Every pull request that touches an `.hjson` file, `freak_fortress_2/` or `stripper/` is checked
+automatically, the way the servers read the files:
 
-- `.hjson` files with async2's HJSON parser (`tools/hjson2json.cpp`); the files in `entwatch/`
-  are also checked against the plugin's layout.
-- `freak_fortress_2/*.cfg` with SourceMod's KeyValues (SMC) parser, which FF2 reads its configs
-  with (`tools/smc/`: SourceMod's own code). Besides SourceMod's errors (an unclosed or extra
-  brace, stray words on a line) it reports a quote not closed on its line, which SourceMod loads
-  without an error but with the quote and the rest of the line in the value.
-- `stripper/*.cfg` with the same parser (Stripper reads them with it too) and Stripper's own
-  rules (`sourcemod-plugins-general/stripper.sp`): only `filter:`/`remove:`, `add:` and `modify:`
-  blocks, none inside another; in `modify:` only `match:`, `replace:`, `delete:` and `insert:`
-  (an `add:` there starts a new block and drops the modify); an `add:` block needs a
+- `.hjson` files: HJSON syntax; the files in `entwatch/` also the layout shown above.
+- `freak_fortress_2/*.cfg`: an unclosed or extra brace, stray words on a line, a quote not closed
+  on its line (the server would load it without an error, with the rest of the line in the value).
+- `stripper/*.cfg`: the same, plus Stripper's rules: only `filter:`/`remove:`, `add:` and
+  `modify:` blocks, none inside another; in `modify:` only `match:`, `replace:`, `delete:` and
+  `insert:` (an `add:` there starts a new block and drops the modify); an `add:` block needs a
   `classname`; keys and values are cut at 255 bytes.
 
 A failing file is marked on its line in the pull request, and a comment on the pull request lists
-the problems (updated on each push). To run it yourself: build both tools as the workflow does,
-then `python3 tools/check_hjson.py ./hjson2json --smc ./smccheck [FILE...]`.
+the problems (updated on each push).
+
+## Format
+
+After a pull request is merged, the config files are formatted automatically, so nobody has to:
+
+- `.cfg` files: indented with tabs, one per section level; the values of consecutive `"key" "value"`
+  lines line up (padded with spaces; a blank line starts a new group; keys over 32 characters
+  keep one space).
+- `.hjson` files: indented with two spaces per level.
+- All: LF line endings, no trailing spaces, no runs of blank lines.
+
+Only whitespace changes (no line split or joined, no quote added or removed), and a file is
+changed only when the servers read it the same before and after. GitHub's web editor and most
+others use the same indentation by themselves.

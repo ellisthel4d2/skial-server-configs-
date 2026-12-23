@@ -9,6 +9,10 @@
 // crash the server); a key or value outside any block is ignored; keys and values are cut at
 // 255 bytes (PLATFORM_MAX_PATH).
 //
+// --dump: print what the parse produced (sections, keys and values, section ends), one per
+// line, for tools/fmt.py to compare a file before and after formatting; problems go to stderr.
+// Exit: 0 fine, 1 problems found (the parse went through), 2 a parse error.
+//
 // A quote not closed on its line is no error to SMC: it ends the string at the line end and
 // keeps the quote in it (key "b", value "1 for: "b" "1). That is reported too: a key, value or
 // section name that starts with a quote. So that an escaped quote (\") at the start of a
@@ -55,6 +59,22 @@ static void MaskQuoteEscapes(std::string &s)
 			s[i] = '\x01';
 }
 
+static bool g_dump = false;
+static void Dump(char kind, const char *a, const char *b = nullptr)
+{
+	if (!g_dump) return;
+	std::string line(1, kind);
+	for (const char *s : {a, b}) {
+		if (!s) continue;
+		line += '\t';
+		for (const char *c = s; *c; c++) {   // one line per event: control bytes escaped
+			if ((unsigned char)*c < 0x20 || *c == '\\') { char e[8]; snprintf(e, sizeof e, "\\x%02x", (unsigned char)*c); line += e; }
+			else line += *c;
+		}
+	}
+	puts(line.c_str());
+}
+
 struct Problem { unsigned int line; std::string msg; };
 
 struct Listener : ITextListener_SMC {
@@ -69,11 +89,17 @@ struct Listener : ITextListener_SMC {
 	}
 	SMCResult ReadSMC_NewSection(const SMCStates *states, const char *name) override {
 		Check(states, name, "section name");
+		Dump('{', name);
 		return SMCResult_Continue;
 	}
 	SMCResult ReadSMC_KeyValue(const SMCStates *states, const char *key, const char *value) override {
 		Check(states, key, "key");
 		Check(states, value, "value");
+		Dump('=', key, value);
+		return SMCResult_Continue;
+	}
+	SMCResult ReadSMC_LeavingSection(const SMCStates *states) override {
+		Dump('}', "");
 		return SMCResult_Continue;
 	}
 };
@@ -121,6 +147,7 @@ struct StripperListener : Listener {
 		return SMCResult_Continue;
 	}
 	SMCResult ReadSMC_LeavingSection(const SMCStates *states) override {
+		Listener::ReadSMC_LeavingSection(states);
 		if (mode == Add) {
 			if (inserts > 0 && !has_classname) {
 				SMCStates at = { add_line, 0 };
@@ -143,6 +170,7 @@ int main(int argc, char **argv)
 	bool stripper = false;
 	for (int i = 1; i < argc; i++) {
 		if (!strcmp(argv[i], "--stripper")) { stripper = true; continue; }
+		if (!strcmp(argv[i], "--dump")) { g_dump = true; continue; }
 		std::string text;
 		if (!ReadFile(argv[i], text)) { printf("%s:0:0: cannot open the file\n", argv[i]); bad = 1; continue; }
 		MaskQuoteEscapes(text);
@@ -154,13 +182,13 @@ int main(int argc, char **argv)
 		SMCError err = ParseStream_SMC(&rs, RawStreamReader, &listener, &states);
 		if (err != SMCError_Okay) {
 			const char *msg = GetSMCErrorString(err);
-			printf("%s:%u:%u: %s\n", argv[i], states.line, states.col, msg ? msg : "unknown error");
-			bad = 1;
+			fprintf(g_dump ? stderr : stdout, "%s:%u:%u: %s\n", argv[i], states.line, states.col, msg ? msg : "unknown error");
+			bad = 2;
 			continue;
 		}
 		for (const Problem &p : listener.problems) {
-			printf("%s:%u:0: %s\n", argv[i], p.line, p.msg.c_str());
-			bad = 1;
+			fprintf(g_dump ? stderr : stdout, "%s:%u:0: %s\n", argv[i], p.line, p.msg.c_str());
+			if (!bad) bad = 1;
 		}
 	}
 	return bad;
