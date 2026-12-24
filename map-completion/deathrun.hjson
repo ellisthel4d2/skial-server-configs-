@@ -254,4 +254,9 @@
 		"targetname": "EndingTrigger"
 		"classname": "trigger_once"
 	},
+  "dr_digital_circus_v4b":
+	{
+		"classname": "trigger_once"
+		"origin": "256 -2944 60.5"
+	},
 }
