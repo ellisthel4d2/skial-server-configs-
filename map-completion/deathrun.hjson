@@ -259,4 +259,9 @@
 		"classname": "trigger_once"
 		"origin": "256 -2944 60.5"
 	},
+   "dr_cold_front_v3b":
+	{
+		"classname": "trigger_once"
+		"origin": "-5252 9589 212.5"
+	},
 }
