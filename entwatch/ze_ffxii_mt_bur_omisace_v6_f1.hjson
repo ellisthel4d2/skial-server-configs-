@@ -182,7 +182,7 @@
       name: "Zombie Fear Magick"
       short: "ZM Fear"
       hammerid: 10986225
-      targetname: "Weapon_zm_fear_zepickup_cs_elite"
+      targetname: "Weapon_zm_fear_zepickup_cs_knife"
       buttons: [
         { type: 1, mode: 0, entity: "user3" }
         { type: 2, mode: 1, hammerid: 10986223, targetname: "Item_zm_fear_relay", output: "OnTrigger", cooldown: 65 }
